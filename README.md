@@ -20,7 +20,17 @@ one model and one harness.
 
 ## Install
 
+### Via `npx skills add` (recommended)
+
+```bash
+npx skills add sybil-solutions/skill-distill
 ```
+
+Follow the prompts to select your agent(s) and install scope (project-level or global).
+
+### Manual installation
+
+```bash
 git clone https://github.com/sybil-solutions/skill-distill
 ln -s "$PWD/skill-distill/skills/skill-distill" ~/.claude/skills/skill-distill    # Claude Code
 ln -s "$PWD/skill-distill/skills/skill-distill" ~/.agents/skills/skill-distill    # Codex

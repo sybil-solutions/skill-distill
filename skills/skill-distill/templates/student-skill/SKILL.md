@@ -1,6 +1,6 @@
 ---
-name: {{name}}
-description: Step-by-step method for <the task>, written for {{model}} in {{harness}}. Use when asked to <the task prompt, in short>.
+name: "{{name}}"
+description: "Step-by-step method for <the task>, written for {{model}} in {{harness}}. Use when asked to <the task prompt, in short>."
 ---
 
 # <Task>
