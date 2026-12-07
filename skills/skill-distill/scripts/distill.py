@@ -110,7 +110,7 @@ def cmd_init(a):
     (run / "reference").mkdir(exist_ok=True)
     if a.reference:
         r = sh([sys.executable, str(EXTRACT), a.reference, "-o", str(run / "reference/reference.md"),
-                "--json", str(run / "reference/reference.json")])
+                "--json", str(run / "reference/reference.json"), "--include-subagents"])
         print(r.stdout.strip() or r.stderr.strip())
     skill = run / "skill"
     if not skill.exists():
