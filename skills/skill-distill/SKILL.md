@@ -114,6 +114,16 @@ they are clearly stuck (same error repeating for 10+ minutes); if you do, say so
 python3 scripts/distill.py evidence runs/<task>
 ```
 
+Optional, with [arc-failure-hook](https://pypi.org/project/arc-failure-hook/) installed:
+`python3 scripts/failure_hook.py trial runs/<task>` files each trial's consequential
+tool failures (a mutating tool erroring, a harness exiting non-zero) at the ARC
+self-filing door — locally queued by default, nothing leaves the machine — and
+collects the matched Open Alignment Values into `runs/<task>/arc-values-addendum.md`.
+The student runs with permissions skipped, so its failures are exactly the ones
+worth filing at the moment the loop can first see them; see
+`adapters/arc-failure-hook.md` for where the seam is and why it is at evidence
+time. Fold any relevant Values into the step-7 fix as traps, cited by case id.
+
 For each trial, read `evidence/trace.md` (what the student did), `evidence/checks.log`, and the screenshots,
 and open the result yourself when the checks can't capture it. Compare it item by item with `acceptance.md`
 and with the reference. Then find the **first divergence**: the earliest point where the student's path went

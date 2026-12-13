@@ -46,6 +46,7 @@ students work with `tmux attach -t distill-<task>`.
 | `skills/skill-distill/scripts/distill.py` | run bookkeeping: `init`, `trial`, `status`, `wait`, `evidence`, `verdict`, `ledger`, `report`, `accept` |
 | `skills/skill-distill/scripts/extract_session.py` | Claude Code / Codex / omp session log → readable reference (drops system and AGENTS.md text) |
 | `skills/skill-distill/scripts/capture_web.py` | serve a web app, drive it in headless Chromium, save screenshots and errors |
+| `skills/skill-distill/scripts/failure_hook.py` | optional: file a trial's consequential tool failures via arc-failure-hook and collect matched Open Alignment Values for the fix step |
 | `skills/skill-distill/adapters/` | one script per student harness: omp, pi, Codex, Claude Code, opencode |
 | `skills/skill-distill/templates/student-skill/` | the starting shape of a produced skill |
 | `examples/` | finished runs: the prompt, the produced skill, the ledger, screenshots |
